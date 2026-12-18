@@ -2,6 +2,12 @@
 
 A beginner-friendly Python project predicting hourly bike rental demand using the **UCI Bike Sharing Dataset** (Capital Bikeshare, Washington, D.C., 2011–2012).
 
+## Team Members
+
+* [@masud956](https://github.com/masud956)
+* Samina — [@Samina-Tishi](https://github.com/Samina-Tishi)
+* Mobasura — [@MReshma24402](https://github.com/MReshma24402)
+
 ## Models Included (5 Models)
 
 1. **Simple Linear Regression** (`temp` only — baseline)
