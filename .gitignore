@@ -1,0 +1,19 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated data & outputs (re-created by bike_demand_prediction.py)
+data/
+outputs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
